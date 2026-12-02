@@ -1,0 +1,17 @@
+# ビルド生成物（バイナリ）
+*.out
+*.test
+
+# IDE / エディタ固有ファイル（必要に応じて）
+.idea/
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# OS X
+.DS_Store
+.Spotlight-V100
+.Trashes
+._*
