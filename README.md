@@ -1,5 +1,7 @@
 # rss-tui
 
+<img width="971" height="226" alt="app_tui" src="https://github.com/user-attachments/assets/07fbcaeb-0e8c-4985-b21d-5b61e8fdcde6" />
+
 Go (`Bubble Tea` + `lipgloss` + `gofeed`) で作った、ターミナル上でRSS/Atomフィードを閲覧できるTUIアプリです。
 代替画面（AltScreen）と縦スクロールに対応しており、ターミナルのスクロール履歴を汚さずに記事一覧や概要を確認できます。
 
